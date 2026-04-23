@@ -1,0 +1,70 @@
+!SESSION 2026-04-23 07:25:13.841 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.10
+java.vendor=Ubuntu
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/tmp/lsp-9e087fd60ac08889dc49a92837636bfd.sock
+Command-line arguments:  -data /home/yalinyoshva10/.codeoss/data/User/workspaceStorage/2a606ff5/redhat.java/ss_ws --pipe=/tmp/lsp-9e087fd60ac08889dc49a92837636bfd.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:23.487
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:23.597
+!MESSAGE There is no bundle org.eclipse.buildship.core.
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:23.598
+!MESSAGE There is no bundle org.eclipse.m2e.core.
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:23.625
+!MESSAGE ProjectRegistryRefreshJob finished 26ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:25.116
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:25.364
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:25.371
+!MESSAGE Initializing Java Language Server 1.53.0.202511140805
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:25.979
+!MESSAGE Setting /usr/lib/jvm/java-21-openjdk-amd64 as 'JavaSE-21' environment (id:1776929125830)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:25.992
+!MESSAGE Setting /usr/lib/jvm/java-11-openjdk-amd64 as 'JavaSE-11' environment (id:1776929125983)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:26.026
+!MESSAGE Setting /usr/lib/jvm/java-17-openjdk-amd64 as 'JavaSE-17' environment (id:1776929125997)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:26.031
+!MESSAGE JVM Runtimes changed, saving new configuration
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:26.131
+!MESSAGE Workspace initialized in 44ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:26.258
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:26.305
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:26.324
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:26.333
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:26.354
+!MESSAGE >> workspace/didChangeConfiguration
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:29.907
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:29.939
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:30.100
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-04-23 07:25:30.121
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:

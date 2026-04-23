@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Attendance Management</h1>
+        
+        <!-- Day 1: Registration -->
+        <div class="section" id="registration-section">
+            <h2>Day 1: Student Registration</h2>
+            <input id="name" placeholder="Enter Full Name">
+            <select id="class">
+                <option value="Beginner">Beginner</option>
+                <option value="Primary">Primary</option>
+                <option value="Junior">Junior</option>
+                <option value="Inter">Inter</option>
+            </select>
+            <button onclick="addStudent()">Register & Generate ID</button>
+            <div id="reg-result"></div>
+        </div>
+
+        <hr>
+
+        <!-- Day 2+: Daily Attendance -->
+        <div class="section" id="attendance-section">
+            <h2>Day 2 Onwards: Mark Attendance</h2>
+            <input id="studentId" placeholder="Enter ID (e.g., B001)">
+            <button onclick="markAttendance()">Mark Present</button>
+            <div id="att-result"></div>
+        </div>
+
+        <div class="nav">
+            <a href="dashboard.html">View Attendance Dashboard</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+2026-04-23 07:33:07.349 [info] Extension host with pid 2591 started
+2026-04-23 07:33:07.350 [error] Error: EEXIST: file already exists, open '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock'
+2026-04-23 07:33:07.365 [error] SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at DE (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:6356)
+    at async hN (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:5990)
+    at async ite.g (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:4849)
+    at async ite.h (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:116:19500)
+2026-04-23 07:33:07.365 [info] Lock '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-04-23 07:33:07.370 [error] SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at DE (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:6356)
+    at async ate (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:6617)
+    at async ite.g (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:4849)
+    at async ite.h (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:116:19500)
+2026-04-23 07:33:07.370 [info] Lock '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock': Could not read pid of lock holder.
+2026-04-23 07:33:07.370 [info] Lock '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock': Deleting a stale lock.
+2026-04-23 07:33:07.753 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-04-23 07:33:07.755 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-04-23 07:33:07.756 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onView:cloudcode.gemini.chatView'
+2026-04-23 07:33:07.756 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2026-04-23 07:33:09.839 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-04-23 07:33:10.000 [info] Lock '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock': Lock acquired.
+2026-04-23 07:33:10.351 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-04-23 07:33:10.352 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-04-23 07:33:10.685 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onCommand:cloudshell.isAuthorized'
+2026-04-23 07:33:11.138 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-23 07:33:11.139 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-23 07:33:11.139 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-23 07:33:16.972 [info] Not activating extension 'ms-python.python': Timed out while searching for 'workspaceContains' pattern **/pylock.*.toml
+2026-04-23 07:33:16.973 [info] Not activating extension 'redhat.java': Timed out while searching for 'workspaceContains' pattern */pom.xml,*/build.gradle,*/settings.gradle,*/build.gradle.kts,*/settings.gradle.kts,*/.classpath
+2026-04-23 07:33:16.973 [info] Not activating extension 'vscjava.vscode-java-dependency': Timed out while searching for 'workspaceContains' pattern */pom.xml,*/build.gradle,*/settings.gradle,*/build.gradle.kts,*/settings.gradle.kts,*/.classpath
+2026-04-23 07:33:16.973 [info] Not activating extension 'vscjava.vscode-java-test': Timed out while searching for 'workspaceContains' pattern */pom.xml,*/build.gradle,*/settings.gradle,*/build.gradle.kts,*/settings.gradle.kts,*/.classpath
+2026-04-23 07:33:16.973 [info] Not activating extension 'vscjava.vscode-maven': Timed out while searching for 'workspaceContains' pattern **/pom.xml
+2026-04-23 07:33:16.973 [error] Error: ENOENT: no such file or directory, open '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock'
+	at async open (node:internal/fs/promises:641:25)
+	at async Object.readFile (node:internal/fs/promises:1245:14)
+	at async DE (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:6278)
+	at async file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:5282
+2026-04-23 07:33:16.973 [info] Lock '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock': The lock was lost unexpectedly.
+2026-04-23 07:33:17.011 [error] Error: ENOENT: no such file or directory, utime '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock'
+	at async Object.utimes (node:internal/fs/promises:1135:10)
+	at async file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:262:5400
+2026-04-23 07:33:17.011 [info] Lock '/home/yalinyoshva10/.codeoss/data/User/workspaceStorage/44332625/vscode.lock': Could not update mtime.
+2026-04-23 07:33:17.062 [info] Eager extensions activated
+2026-04-23 07:33:17.062 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2026-04-23 07:33:17.063 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'
+2026-04-23 07:33:17.063 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-04-23 07:33:17.064 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2026-04-23 07:33:17.064 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-04-23 07:33:23.058 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'api', root cause: googlecloudtools.cloudcode
+2026-04-23 07:33:24.925 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2026-04-23 07:33:25.638 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter-renderers, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2026-04-23 07:33:34.739 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-04-23 07:46:52.263 [info] ExtensionService#_doActivateExtension vscode.simple-browser, startup: false, activationEvent: 'onOpenExternalUri:https'

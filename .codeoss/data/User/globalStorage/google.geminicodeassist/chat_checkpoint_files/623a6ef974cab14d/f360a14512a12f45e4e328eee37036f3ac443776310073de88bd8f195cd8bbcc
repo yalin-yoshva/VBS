@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+        .stat-card { background: #e7f3ff; padding: 15px; border-radius: 8px; text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border-bottom: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container" style="width: 700px;">
+        <h1>Dashboard</h1>
+        
+        <div class="stats-grid">
+            <div class="stat-card"><strong>Total Students</strong><br><span id="total-s">0</span></div>
+            <div class="stat-card"><strong>Total Attendance</strong><br><span id="total-a">0</span></div>
+        </div>
+
+        <h3>Class-wise Attendance</h3>
+        <div id="class-breakdown"></div>
+
+        <h3>Daily Attendance Log</h3>
+        <table id="log-table">
+            <thead>
+                <tr><th>Date</th><th>ID</th><th>Name</th><th>Class</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div class="nav">
+            <a href="index.html">Back to Entry Page</a>
+            <button onclick="resetData()" style="background: #fa3e3e; margin-top: 20px;">Clear All Data</button>
+        </div>
+    </div>
+
+    <script>
+        function initDashboard() {
+            const students = JSON.parse(localStorage.getItem('students')) || [];
+            const attendance = JSON.parse(localStorage.getItem('attendance')) || [];
+
+            document.getElementById('total-s').innerText = students.length;
+            document.getElementById('total-a').innerText = attendance.length;
+
+            const classList = ['Beginner', 'Primary', 'Junior', 'Inter'];
+            let breakdownHtml = '<ul>';
+            classList.forEach(cls => {
+                const classAttendance = attendance.filter(a => a.className === cls).length;
+                const totalInClass = students.filter(s => s.class === cls).length;
+                breakdownHtml += `<li><strong>${cls}:</strong> ${classAttendance} present marks (out of ${totalInClass} students)</li>`;
+            });
+            breakdownHtml += '</ul>';
+            document.getElementById('class-breakdown').innerHTML = breakdownHtml;
+
+            const tbody = document.querySelector('#log-table tbody');
+            tbody.innerHTML = '';
+            attendance.sort((a,b) => new Date(b.date) - new Date(a.date)).forEach(entry => {
+                tbody.innerHTML += `<tr>
+                    <td>${entry.date}</td>
+                    <td>${entry.id}</td>
+                    <td>${entry.name}</td>
+                    <td>${entry.className}</td>
+                </tr>`;
+            });
+        }
+
+        function resetData() {
+            if(confirm("This will delete all student records and attendance. Continue?")) {
+                localStorage.clear();
+                location.reload();
+            }
+        }
+        window.onload = initDashboard;
+    </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+2026-04-23 07:33:27.556 [warning] Dir "/home/yalinyoshva10/.pixi/envs" is not watchable (directory does not exist)
+2026-04-23 07:33:27.556 [warning] Dir "/home/.pixi/envs" is not watchable (directory does not exist)
+2026-04-23 07:33:28.047 [info] Not enabling terminal env var experiment in multiroot remote workspaces
+2026-04-23 07:33:28.048 [info] Starting Environment refresh
+2026-04-23 07:33:28.048 [info] Searching for interpreters in posix paths locator
+2026-04-23 07:33:28.084 [info] Searching for pyenv environments
+2026-04-23 07:33:28.084 [info] Searching for conda environments
+2026-04-23 07:33:28.087 [info] Searching for global virtual environments
+2026-04-23 07:33:28.087 [info] Searching for custom virtual environments
+2026-04-23 07:33:28.183 [info] pyenv is not installed
+2026-04-23 07:33:28.183 [info] Finished searching for pyenv environments: 129 milliseconds
+2026-04-23 07:33:28.185 [info] Finished searching for custom virtual envs: 124 milliseconds
+2026-04-23 07:33:28.235 [info] > conda info --json
+2026-04-23 07:33:28.306 [info] > hatch env show --json
+2026-04-23 07:33:28.306 [info] cwd: ~
+2026-04-23 07:33:28.362 [info] > hatch env show --json
+2026-04-23 07:33:28.362 [info] cwd: /home
+2026-04-23 07:33:28.376 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-04-23 07:33:28.379 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-04-23 07:33:28.533 [info] > pyenv which python
+2026-04-23 07:33:28.533 [info] cwd: ~
+2026-04-23 07:33:28.534 [info] Finished searching for global virtual envs: 478 milliseconds
+2026-04-23 07:33:28.549 [error] readdir() failed for "/home/lost+found" (Error: EACCES: permission denied, scandir '/home/lost+found')
+2026-04-23 07:33:29.348 [info] Found: /bin/python --> /bin/python3.12
+2026-04-23 07:33:29.638 [info] Found: /bin/python3 --> /bin/python3.12
+2026-04-23 07:33:29.648 [info] Found: /bin/python3.12 --> /bin/python3.12
+2026-04-23 07:33:29.937 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2026-04-23 07:33:29.949 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2026-04-23 07:33:29.950 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12
+2026-04-23 07:33:30.331 [info] Finished searching for interpreters in posix paths locator: 2163 milliseconds
+2026-04-23 07:33:30.331 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-04-23 07:33:30.689 [info] > /usr/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-04-23 07:33:30.696 [info] Environments refresh paths discovered (event): 2651 milliseconds
+2026-04-23 07:33:30.696 [info] Environments refresh paths discovered: 2658 milliseconds
+2026-04-23 07:33:31.224 [info] Environments refresh finished (event): 3184 milliseconds
+2026-04-23 07:33:31.296 [info] Environment refresh took 3257 milliseconds
+2026-04-23 07:33:31.336 [info] Python interpreter path: /bin/python
+2026-04-23 07:33:31.428 [info] Not enabling terminal env var experiment in multiroot remote workspaces
+2026-04-23 07:33:39.698 [info] Starting Jedi language server for yalinyoshva10.
+2026-04-23 07:55:28.629 [info] Discover tests for workspace name: yalinyoshva10 - uri: /home/yalinyoshva10
+2026-04-23 07:55:28.657 [info] Starting Environment refresh
+2026-04-23 07:55:28.662 [error] readdir() failed for "/home/lost+found" (Error: EACCES: permission denied, scandir '/home/lost+found')
+2026-04-23 07:55:28.699 [info] Environments refresh finished (event): 71 milliseconds
+2026-04-23 07:55:28.699 [info] Environments refresh paths discovered: 71 milliseconds
+2026-04-23 07:55:28.706 [info] Environment refresh took 79 milliseconds
+2026-04-23 07:55:28.721 [info] > pyenv which python
+2026-04-23 07:55:28.721 [info] cwd: /home
+2026-04-23 07:55:28.750 [info] Discover tests for workspace name: home - uri: /home
